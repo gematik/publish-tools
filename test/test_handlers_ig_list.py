@@ -439,7 +439,7 @@ def test_legacy_dates_are_ignored_and_older_ballots_collapse(version_links):
     assert links["https://example.org/3.0.0-ballot.2"] is True
     assert links["https://example.org/3.0.0-ballot.3"] is False
     assert html.count('class="package-id"') == 1
-    assert 'alt="gematik"' in html
+    assert 'alt="gematik GmbH"' in html
     assert "Veröffentlicht:" not in html
     assert "2026-06-01" not in html
     edition = IgList(guides=[guide]).guides[0].editions[0]
