@@ -348,7 +348,9 @@ def test_list_groups_versions_by_package(version_links):
         assert links[f"https://example.org/{package}/1.9.0"] is True
     assert "<script>unsafe</script>" not in html
     assert 'href="https://example.org/one/1.10.0">1.10.0</a>' in html
-    assert 'Same title (<a href="https://example.org/history.html">Historie</a>)' in html
+    assert (
+        'Same title (<a href="https://example.org/history.html">Historie</a>)' in html
+    )
     assert '<a class="ig-name"' not in html
 
 
