@@ -2,6 +2,11 @@
 
 # Release Notes FHIR Publish Tools
 
+## Release 0.5.0
+
+* Add a “Historie” link next to each IG title in the package overview, pointing to `history.html` under the guide’s canonical URL
+* Hide the history link for packages that contain multiple IGs in the same version
+
 ## Release 0.4.0
 
 * Redesign the IG overview and publication history with responsive layouts and gematik branding

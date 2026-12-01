@@ -33,7 +33,7 @@
     <div class="package-list">
     {% for package in packages %}
     <article class="card">
-        <div class="package-heading"><h3 class="package-title">{{ package.name | safe_escape }}</h3>
+        <div class="package-heading"><h3 class="package-title">{{ package.name | safe_escape }}{% if package.history_url %} (<a href="{{ package.history_url | safe_escape }}">Historie</a>){% endif %}</h3>
         <p class="package-id">{{ package.package_id | safe_escape }}</p></div>
         {% if package.latest %}
         <section class="release-channel stable">
