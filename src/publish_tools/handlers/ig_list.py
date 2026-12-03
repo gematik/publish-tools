@@ -106,6 +106,7 @@ def render(registry_dir: Path, ig_list: IgList | None = None):
             {
                 "name": guide.name,
                 "package_id": guide.npm_name,
+                "history_url": f"{str(guide.canonical).rstrip('/')}/history.html",
                 "editions": {},
             },
         )
@@ -127,6 +128,8 @@ def render(registry_dir: Path, ig_list: IgList | None = None):
                 },
             )
             release["igs"].append(edition)
+            if len(release["igs"]) > 1:
+                package["history_url"] = None
         for releases in channels.values():
             for release in releases.values():
                 release["igs"].sort(
